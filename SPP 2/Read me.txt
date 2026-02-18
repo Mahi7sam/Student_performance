@@ -1,0 +1,24 @@
+@SPP (Student Performance Prediction) created by the group of six in Table-2
+
+-Rajwin George A R
+-Ashmi J
+-Kisholin
+-Sakthiya M
+-Shamili L K
+-Albert Samuel
+
+Thank You for using our application!!!!!!!!
+
+To open
+-------
+SPP --> dist --> GUI.exe
+
+
+CSV files needed to train
+-------------------------
+SPP --> CSV --> To Train --> file(name.CSV)
+
+
+CSV files needed to predict
+---------------------------
+SPP --> CSV --> To Predict --> file(name.CSV)
